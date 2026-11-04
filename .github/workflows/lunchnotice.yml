@@ -1,8 +1,10 @@
 name: LunchNotice
 
 on:
-  schedule:
-    - cron: "00 2 * * *"    # TSİ 07:08
+  # Zamanlama kapatildi: gruba menu mesajini artik VM'deki @Lunchaibot atiyor
+  # (LunchBot reposu, hafta ici 08:30). Geri acmak icin alttaki iki satiri ac.
+  # schedule:
+  #   - cron: "00 2 * * *"    # TSİ 07:08
   workflow_dispatch:
 
 jobs:
